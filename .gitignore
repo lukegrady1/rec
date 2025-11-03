@@ -1,0 +1,64 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+vendor/
+tmp/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+coverage/
+*.cover
+*.coverprofile
+
+# Docker
+docker-compose.override.yml
+
+# Build artifacts
+apps/api/bin/
+apps/web/dist/
+apps/jobs/bin/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Instruction files (claude.md and feature specs)
+# All instruction files are in the instructions/ directory
+instructions/
+
+# Keep only essential markdown files in root
+*.md
+!README.md
+!QUICKSTART.md
+!PROJECT_STATUS.md
+!SECURITY.md
+!docs/**/*.md

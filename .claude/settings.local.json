@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(go mod:*)",
+      "Bash(npm install)",
+      "Bash(docker compose:*)",
+      "Bash(go build:*)",
+      "Bash(curl:*)",
+      "Bash(find:*)",
+      "Bash(if [ -f .env ])",
+      "Bash(then grep POSTGRES .env)",
+      "Bash(else echo \"No .env file found\")",
+      "Bash(fi)",
+      "Bash(findstr:*)",
+      "Bash(docker system prune:*)",
+      "Bash(cat:*)",
+      "Bash(npm install:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker inspect:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

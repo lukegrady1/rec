@@ -1,0 +1,55 @@
+.rbc-calendar {
+  font-size: 0.92rem;
+}
+
+.rbc-toolbar {
+  display: none; /* we use our own CalendarToolbar */
+}
+
+.rbc-event {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.rbc-selected {
+  outline: 2px solid var(--color-ring, #000);
+}
+
+.rbc-today {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+/* Dark mode overrides */
+.dark .rbc-calendar {
+  background-color: transparent;
+  color: #e5e5e5;
+}
+
+.dark .rbc-header {
+  border-color: #404040;
+  color: #e5e5e5;
+}
+
+.dark .rbc-off-range-bg {
+  background-color: #1a1a1a;
+}
+
+.dark .rbc-today {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.dark .rbc-month-view,
+.dark .rbc-time-view,
+.dark .rbc-agenda-view {
+  border-color: #404040;
+}
+
+.dark .rbc-day-bg,
+.dark .rbc-month-row {
+  border-color: #404040;
+}
+
+.dark .rbc-time-slot {
+  border-top-color: #404040;
+}
